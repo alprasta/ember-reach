@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Ember Reach — a deep-space survey</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <canvas id="game" width="1280" height="720"></canvas>
+  <p id="status" class="sr-only" role="status" aria-live="polite">Ember Reach. Press Enter or click Launch to fly.</p>
+  <p class="controls sr-only">
+    WASD / arrows — thrust · E — scan a site in range ·
+    Click a planet — set course · P — pause · M — mute
+  </p>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

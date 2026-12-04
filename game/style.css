@@ -1,0 +1,36 @@
+/* EMBER REACH — page chrome around the canvas. The game itself is drawn on
+   the canvas, which fills the frame exactly; the text below it exists only for
+   screen readers, so a screenshot is the game and nothing else. */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #04060d;
+  color: #e8ecf4;
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+}
+
+main {
+  margin: 0;
+  padding: 0;
+}
+
+canvas {
+  display: block;
+  width: 1280px;
+  height: 720px;
+  background: #050914;
+  cursor: crosshair;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
